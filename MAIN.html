@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICSP BATS-STATE-U WEBSITE</title>
+  <link rel="icon" type="image/png" href="images/LOGO.png">
+  <link rel="stylesheet" href="css/MAIN.css">
+</head>
+<body>
+
+<!-- ===== Loading Screen ===== -->
+  <div id="Loading">
+    <div class="progress-bar">
+      <div class="progress"></div>
+    </div>
+  </div>
+
+<!-- ===== Navigation Bar ===== -->
+<header class="animated-header">
+  <nav class="navbar">
+    <img src="images/LOGO.png" class="logopic" alt="Logo">
+
+    <div class="mobile-toggle" id="mobile-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul class="nav-links" id="nav-links" style="cursor:pointer;">
+      <li><a onclick="window.location.href='MAIN.html'" style="background-color: rgb(210, 0, 0);">Home</a></li>
+      <li><a onclick="window.location.href='CAMPUS.html'">Campus</a></li>
+      <li><a onclick="window.location.href='Facility.html'">CICS Facility</a></li>
+      <li><a onclick="window.location.href='Faculty.html'">CICS Faculty</a></li>
+      <li><a onclick="window.location.href='About.html'">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- ===== Picture ===== -->
+<section id="hero" class="carousel-background">
+  <div class="slides">
+    <div class="slide" id="slide1"></div>
+    <div class="slide" id="slide2"></div>
+    <div class="slide" id="slide3"></div>
+    <div class="slide" id="slide4"></div>
+  </div>
+
+<div class="overlay-text">
+  <h1>Welcome Red Spartans</h1>
+  <h4>Let's explore the World of Red<br>
+      Spartans Community!</h4>
+  <h6>Want to be part of the Red Spartan community?</h6>
+    <div class="buttons">
+        <button class="btn" onclick="window.location.href='https://dione.batstate-u.edu.ph/tao/#/application/closed'"><span></span>
+          <p data-start="good luck!" data-text="Be a red spartan!" data-title="Apply Now!"></p>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Welcome ===== -->
+<section id="welcome">
+  <div class="Text">
+    <h3>Welcome to</h3>
+    <h2>BATANGAS STATE UNIVERSITY</h2>
+    <h3>The Philippines' National Engineering University</h3>
+  </div>
+  <div class="Start">
+    <button>Get Started</button>
+  </div>
+</section>
+
+<!-- ===== Image Feature ===== -->
+<section id="features">
+  <div class="feature">
+    <H2>INSIGHTS</H2>
+  </div>
+
+  <div class="slider" style="--width: 200px; --height: 300px; --quantity: 4;">
+    <div class="list">
+    
+    <!-- CARD 1 -->
+      <div class="item" style="--position: 1">
+        <div class="cards" data-modal="modal1" data-label="EVENTS" style="background-image: url(images/PORT\ 1.jpg);">
+        </div>
+      </div>
+    
+    <!-- CARD 2 -->    
+    <div class="item" style="--position: 2">
+      <div class="cards" data-modal="modal2" data-label="ACTIVITIES" style="background-image: url(images/PORT\ 2.jpg)">
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+      <div class="item" style="--position: 3">
+        <div class="cards" data-modal="modal3" data-label="SCHOOL" style="background-image: url(images/PORT\ 3.jpg)">
+        </div>
+      </div>
+
+    <!-- CARD 4 -->
+    <div class="item" style="--position: 4">
+      <div class="cards" data-modal="modal4" data-label="LIFE INSIDE CAMPUS" style="background-image: url(images/PORT\ 4.jfif)">
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+  <!-- MODALS -->
+<!-- MODAL 1 -->
+<div id="modal1" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>EVENTS</h2>
+    <div class="modal-scroll">
+      <div class="modal-item">
+        <img src="images/DATABIZZ.jfif" alt="Photo 1">
+        <div class="modal-text">
+          <h3>Data Biz</h3>
+            <p>This seminar aims to enhance IT students’ 
+            skills and provide valuable lessons on the use and 
+            creation of Artificial Intelligence (AI). It focuses
+            on helping students understand AI concepts, tools, and 
+            applications, while encouraging them to develop innovative 
+            solutions using AI technologies. Through this seminar,
+            participants will gain practical knowledge and hands-on 
+            experience that will prepare them for future advancements 
+            in the field of information technology.
+            </p>
+        </div>
+      </div>
+
+      <div class="modal-item">
+        <img src="images/INTRAMS.jpg" alt="Photo 2">
+          <div class="modal-text">
+            <h3>Intrams</h3>
+            <p>This event takes place every year, where students compete 
+            in e-sports and traditional sports to earn points and victory
+            for their respective houses. It promotes teamwork, healthy 
+            competition, and school spirit while showcasing students’ 
+            skills in both physical and digital games.</p>
+          </div>
+      </div>
+
+      <div class="modal-item">
+        <img src="images/YELL.jpg" alt="Photo 3">
+          <div class="modal-text">
+            <h3>Yell</h3>
+            <p>This event is held exclusively for freshman students to 
+            welcome them to the department. It introduces new students
+            to the academic environment, departmental activities, and 
+            fellow classmates, helping them feel included and prepared 
+            for their journey in the program.</p>
+          </div>
+      </div>
+
+            <div class="modal-item">
+        <img src="images/Techbreak.jfif" alt="Photo 4">
+          <div class="modal-text">
+            <h3>TechBreak</h3>
+            <p>The TechBreak seminar is designed to give IT students time
+               to relax, take a break from their busy schedules, and refresh
+               their minds while learning something new.</p>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 2 -->
+<div id="modal2" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>ACTIVITIES</h2>
+    <div class="modal-scroll">
+      <div class="modal-item">
+        <img src="images/data base.jpg" alt="Act 1">
+
+        <div class="modal-text">
+          <h3>Data & Information Systems</h3>
+          <h4>Access Database</h2>
+          <p>Teaches students how data is stored, organized, and 
+          retrieved using tables, forms, and queries.</p>
+        </div>
+      </div>
+
+      <div class="modal-item">
+        <img src="images/WebDev.webp" alt="Act 2">
+          <div class="modal-text">
+            <h3>Web Development</h3>
+            <h4>HTML, CSS, JAVASCRIPT</h4>
+            <p>Introduces students to basic web page structure and layout 
+            using HTML, CSS, JAVASCRIPT.</p>
+          </div>
+      </div>
+
+      <div class="modal-item">
+        <img src="images/computer-programming.webp" alt="Act 3">
+        <div class="modal-text">
+          <h3>Programming & Problem-Solving</h3>
+          <h4>Algorithms & Coding</h4>
+          <p>Develop logical thinking and step-by-step problem solving. 
+          Students apply these skills through coding exercises that 
+          build creativity and prepare them for tech careers.</p>
+        </div>
+      </div>
+
+      <div class="modal-item">
+        <img src="images/Networking.jpg" alt="Act 4" style="width: 160px; height: 110px; border-radius: 10px; box-shadow: 0 3px 8px rgba(0,0,0,0.2); object-fit: cover;">
+        <div class="modal-text">
+          <h3>Computer Systems & Networking</h3>
+          <h4>Cables & Binary</h4>
+          <p>Students learn basic hardware/networking concepts and how 
+          computers represent data through 0s and 1s. Binary quizzes 
+          check their understanding before advancing.</p>
+        </div>
+      </div>
+
+      <div class="modal-item">
+        <img src="images/exam.webp" alt="Act 5">
+        <div class="modal-text">
+          <h3>Assessments</h3>
+          <h4>Quiz & Exam</h4>
+          <p>Measure early understanding and overall progress of the 
+          semester’s lessons.</p>
+        </div>
+      </div>
+      
+      <div class="modal-item">
+        <img src="images/SEMINAR.jfif" alt="Act 6">
+        <div class="modal-text">
+          <h3>Academic & Co-Curricular Activities</h3>
+          <h4>Academic Activities & Seminars</h4>
+          <p>Details about the event.</p>
+          <h4>Intramurals</h4>
+          <p>Promote balance, teamwork, and school spirit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 3 -->
+<div id="modal3" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>SCHOOL</h2>
+    <div class="modal-scroll">
+
+      <div class="modal-item">
+        <img src="images/STUDENTS.jpg" alt="Info 1">
+          <div class="modal-text">
+            <h3>2000 Students</h3>
+            <p>A large and diverse student population that encourages 
+            collaboration, innovation, and active participation in 
+            academic and extracurricular activities.</p>
+            <h3>Professors</h3>
+            <p>Experienced instructors who guide students, conduct research,
+            and connect classroom learning to real-world IT applications.
+            </p>
+          </div>
+      </div>
+
+      <div class="modal-item">
+          <img src="images/LAB.jpg" alt="Info 2">
+            <div class="modal-text">
+              <h3>2 Computer Labaratories</h3>
+              <p>Dedicated laboratories where students practice programming, 
+              networking, and system development, turning concepts into 
+              hands-on projects.</p>
+              <h3>28 Subjects</h3>
+              <p>A comprehensive IT curriculum covering foundational and 
+              advanced topics to build strong technical and analytical 
+              skills.</p>
+          </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 4 -->
+<div id="modal4" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2> Campus Life </h2>
+    <div class="modal-scroll">
+
+    <div class="modal-item">
+      <img src="images/CICS.jpg" alt="Life 1">
+    <div class="modal-text">
+      <h3>Campus Life</h3>
+      <p>Campus life for IT students is vibrant and active. 
+        They spend their days learning, hanging out with friends, 
+        and exploring different areas of the campus. The canteen is 
+        where students bond, while the gym helps them stay fit and
+        relieve stress. The library offers a quiet space for study 
+        and group work, and intramurals build teamwork, school spirit,
+        and balance beyond academics.</p>
+      </div>
+    </div>
+
+      <div class="modal-item">
+      <img src="images/STUDENTS.jpg" alt="Life 2">
+        <div class="modal-text">
+          <h3>Students</h3>
+          <p>IT students on campus are curious, creative, and 
+          collaborative. They work together on projects, help 
+          each other learn, and create a supportive community 
+          that makes the campus feel alive.</p>
+        </div>
+      </div>
+
+      <div class="modal-item">
+      <img src="images/CANTEEN.jpg" alt="Life 3">
+        <div class="modal-text">
+          <h3>Environment</h3>
+          <p>The campus environment is a mix of lively social spots 
+          and peaceful study areas. It provides safe, comfortable 
+          spaces where students can focus, relax, and grow academically
+          and personally.</p>
+
+         <h3>Student Perception</h3>
+         <p>Students see the campus as a second home—welcoming, 
+          energetic, and full of opportunity. They feel motivated 
+          by their peers, supported by their teachers, and inspired 
+          by the facilities that help them succeed.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Info ===== -->
+<section id="Leading">
+    <div class="card-container left">
+      <div class="card card1" style="background-image: url('images/Building.png')"></div>
+        <div class="text">
+          <h1>The CICS</h1>
+          <p>The college of informatics and computing sciences
+            focuses on the technical aspects and real-world
+            applications of Business Analytics, Artificial Intelligence,
+            Machine Learning, Deep Learning, IoT and Security
+            Protocols. The college also prepares the graduate to
+            address various user needs including the selection,
+            creation, application, development, evaluation,
+            integration and management of computing technologies
+            within the administration of the computing-based
+            system.</p>
+        </div>
+    </div>
+</section>
+<section id="barrier1">
+  <div class="Solid">
+    <h1> FEATURED MAJORS </h1>
+  </div>
+</section>
+<section id="Leading1">
+  <div class="card-container right">
+    <div class="card card2" style="background-image: url('images/server.png')"></div>
+      <div class="text">
+        <h1>Network Technology</h1>
+        <p>IT specializing in Network Technology 
+            focuses on building, managing, and securing 
+            computer networks that connect systems and users.
+             Professionals in this field ensure reliable data communication, 
+             protect networks from cyber threats, and maintain smooth, efficient 
+             connectivity within organizations.
+            system.</p>
+      </div>
+    </div>
+</section>
+<section id="Leading2">
+  <div class="card-container">
+    <div class="card card3" style="background-image: url('images/Analythics.png')"></div>
+      <div class="text">
+        <h1>Business Analytics</h1>
+        <p>Business Analytics is the practice of using data, statistical methods, 
+            and technology to analyze business performance and guide decision-making. 
+            It helps organizations identify trends, solve problems, and improve efficiency 
+            by turning data into actionable insights that drive growth and strategy.</p>
+      </div>
+    </div>
+</section>
+<section id="Leading3">
+  <div class="card-container right">
+    <div class="card card4" style="background-image: url('images/service.png'); background-position-x: 80% ;"></div>
+      <div class="text">
+        <h1>Service Management</h1>
+        <p>Service Management is the process of designing, delivering, managing, 
+            and improving the way an organization provides services to meet customer 
+            and business needs. It focuses on ensuring quality, efficiency, and consistency 
+            in service delivery, often using frameworks like ITIL to align services with 
+            organizational goals.</p>
+      </div>
+    </div>
+</section>
+
+<section class="Video">
+  <div class="video-wrapper">
+    <div class="video-container">
+      <video id="bsuVideo" class="styled-video">
+        <source src="videos/BSU.mp4" type="video/mp4">
+      </video>
+    <div class="play-overlay" id="playOverlay">
+        <div class="play-btn"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="desc">
+    <p>The College of Informatics and Computing Science is committed to delivering quality 
+      higher education that emphasizes excellence in teaching, advanced facilities, and an enjoyable 
+      learning experience. The college provides students with the knowledge and skills they need to succeed 
+      in the fields of information technology, while fostering innovation, collaboration, and personal growth 
+      in a supportive academic environment.
+    </p>
+  </div>
+</section>
+
+<!-- ===== ORGANIZATIONS ===== -->
+<section class="Orgz">
+  <div class="orgz-container">
+    <a href="https://www.facebook.com/focusbatcc" target="_blank" class="orgz">
+      <img src="images/Focus.png" alt="Focus">
+    </a>
+
+    <a href="https://www.facebook.com/JPCS.BSUMalvar" target="_blank" class="orgz">
+      <img src="images/JPCS.png" alt="JPCS">
+    </a>
+
+    <a href="https://www.facebook.com/OKA.The.LASER#" target="_blank" class="orgz">
+      <img src="images/Laser.png" alt="LASER">
+    </a>
+
+    <a href="https://www.facebook.com/peerfacilitatorsociety.batstateumalvar#" target="_blank" class="orgz">
+      <img src="images/PFS.png" alt="Peer Facilitator Society">
+    </a>
+
+    <a href="https://www.facebook.com/sscmalvar" target="_blank" class="orgz">
+      <img src="images/SSC.png" alt="SSC">
+    </a>
+  </div>
+
+  <div class="orgz-text">
+    <h1>ORGANZATIONS</h1>
+  </div>
+</section>
+
+<!-- ===== CONTACT US ===== -->
+<section class="inq">
+  <div class="contact-container">
+    <div class="contact-info">
+      <img src="images/LOGO.png" class="contact-logo">
+      
+      <h2>Contact Us</h2>
+      <p class="contact-details">
+        Batangas State University – The National Engineering University <br>
+        Malvar Campus, Batangas, Philippines <br><br>
+        <strong>Email:</strong> oc.malvar@g.batstate-u.edu.ph <br>
+        <strong>Trunkline Number:</strong> (043) 778 – 2170, (043) 778 – 6633 (043)  406 – 0830
+      </p>
+    </div>
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+      <input type="hidden" name="access_key" value="b2820db1-f375-474a-bd36-9121f653b61b">
+
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+<section class="social-links">
+  <div class="social-row">
+    <a href="https://www.tiktok.com/@batstateutheneu?_r=1&_t=ZS-91OUR6VGUjw" target="_blank" class="social-icon tiktok" data-label="TikTok">
+      <img src="images/TT.png" alt="TikTok">
+    </a>
+    <a href="https://youtube.com/@batstateutheneu?si=HEL8fwxd9OnaTInd" target="_blank" class="social-icon youtube" data-label="YouTube">
+      <img src="images/YT.png" alt="YouTube">
+    </a>
+    <a href="https://www.facebook.com/share/1AAnZHnVks/?mibextid=wwXIfr" target="_blank" class="social-icon facebook" data-label="Facebook">
+      <img src="images/FB.png" alt="Facebook">
+    </a>
+    <a href="https://www.instagram.com/cicsscjplpcmalvar?igsh=Nnkwb2M3aWVnem13" target="_blank" class="social-icon instagram" data-label="Instagram">
+      <img src="images/IG.png" alt="Instagram">
+    </a>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+  <footer>
+    <p>Copyright @ 2025 College of informatic and computing sciences batstateu malvar</p>
+  </footer>
+
+  <script src="javascript/MAIN.js" defer></script>
+</body>
+</html>
+

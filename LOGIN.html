@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account ICSP Bats-State-U</title>
+  <link rel="icon" type="image/png" href="images/LOGO.png">
+  <link rel="stylesheet" href="LOGIN.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LOGIN FORM -->
+  <div class="form-box active" id="login-form">
+    <form id="loginForm">
+      <!-- LOGO HEADER -->
+      <div class="form-header">
+        <img src="images/LOGO.png" alt="Logo" class="form-logo">
+      </div>
+
+      <input type="email" name="email" placeholder="Email" required>
+      <div class="password-container">
+        <input type="password" id="loginPassword" name="password" placeholder="Password" required>
+        <span class="toggle-password" onclick="togglePassword('loginPassword', this)">
+          <i class="fas fa-eye-slash"></i>
+        </span>
+      </div>
+      <p class="forgot-password">
+        <a href="#" onclick="showForgotPassword()">Forgot Password?</a>
+      </p>
+      <button type="submit">Login</button>
+      <p>Don't have an account? <a href="#" onclick="showForm('register-form')">Register</a></p>
+      <div id="login-msg" class="msg"></div>
+    </form>
+  </div>
+
+  <!-- REGISTER FORM -->
+  <div class="form-box" id="register-form">
+    <form id="registerForm">
+      <!-- LOGO HEADER -->
+      <div class="form-header">
+        <img src="images/LOgooooo.png" alt="Logo" class="form-logo">
+      </div>
+
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <div class="password-container">
+        <input type="password" id="registerPassword" name="password" placeholder="Create Password" required>
+        <span class="toggle-password" onclick="togglePassword('registerPassword', this)">
+          <i class="fas fa-eye-slash"></i>
+        </span>
+      </div>
+
+      <!-- OTP section -->
+      <div id="otp-section" style="display:none; margin-bottom:20px;">
+        <input type="text" id="otpInput" placeholder="Enter OTP" maxlength="6">
+        <button type="button" onclick="verifyOTP()">Verify OTP</button>
+      </div>
+
+      <button type="submit">Register</button>
+      <p>Already have an account? <a href="#" onclick="showForm('login-form')">Login</a></p>
+      <div id="register-msg" class="msg"></div>
+    </form>
+  </div>
+
+  <!-- FORGOT PASSWORD FORM -->
+  <div class="form-box" id="forgot-form">
+    <form id="forgotForm">
+      <!-- LOGO HEADER -->
+      <div class="form-header">
+        <img src="images/LOgooooo.png" alt="Logo" class="form-logo">
+      </div>
+
+      <p>Reach for us in order to change password.</p>
+      <p>Icsp.business@gmail.com</p>
+      <p>Remembered? <a href="#" onclick="showForm('login-form')">Login</a></p>
+      <div id="forgot-msg" class="msg"></div>
+    </form>
+  </div>
+
+</div>
+
+<script src="LOGIN.js" defer></script>
+</body>
+</html>

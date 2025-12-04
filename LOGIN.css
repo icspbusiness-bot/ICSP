@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url(images/bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+/* ========= GLASS BOX (LOG IN + REGISTER) ========= */
+.form-box {
+  width: 100%;
+  padding: 35px 30px;
+
+  /* GLASS EFFECT */
+  background: rgba(128, 0, 0, 0.22);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  /* SMOOTH ROUND CORNERS */
+  border-radius: 28px;
+
+  /* SINGLE MAROON BORDER */
+  border: 2px solid rgba(128, 0, 0, 0.5);
+
+  /* DEPTH */
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+
+  display: none;
+  transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+  overflow: hidden;
+}
+
+/* Opening / closing animations */
+@keyframes foldClose {
+  0% { opacity: 1; transform: scaleY(1); }
+  100% { opacity: 0; transform: scaleY(0); }
+}
+
+@keyframes foldOpen {
+  0% { opacity: 0; transform: scaleY(0); }
+  100% { opacity: 1; transform: scaleY(1); }
+}
+
+.form-box.closing {
+  animation: foldClose 0.4s forwards;
+  transform-origin: center;
+}
+
+.form-box.opening {
+  display: block;
+  animation: foldOpen 0.4s forwards;
+  transform-origin: center;
+}
+
+.form-box.active {
+  display: block;
+}
+
+/* ================= FORM HEADER LOGO ================= */
+.form-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.form-logo {
+  width: 350px;          /* adjust size if needed */
+  height: auto;
+  border-radius: 12px;   /* optional soft corners */
+  object-fit: contain;
+}
+
+/* hide h2 if still present */
+h2 {
+  display: none;
+}
+
+/* INPUT FIELDS */
+input {
+  width: 100%;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 18px;
+}
+
+input::placeholder {
+  color: #f3d2d2;
+}
+
+/* PASSWORD TOGGLE */
+.password-container {
+  position: relative;
+}
+
+.password-container input {
+  padding-right: 42px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #ffdede;
+  font-size: 18px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  background: #800000;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 500;
+  margin-bottom: 15px;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: #a30000;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+/* OTP */
+#otp-section input {
+  width: calc(100% - 110px);
+  display: inline-block;
+  margin-right: 10px;
+}
+
+#otp-section button {
+  width: 90px;
+  display: inline-block;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 10px;
+  background: #800000;
+}
+
+/* TEXTS AND LINKS */
+p {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #ffecec;
+}
+
+p a {
+  color: #ffbfbf;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+/* PASSWORD INPUT FOCUS FIX */
+.password-container input:focus {
+  background: rgba(255,255,255,0.25);
+  color: #fff;
+  box-shadow: 0 0 10px rgba(128,0,0,0.45);
+}
